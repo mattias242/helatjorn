@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:hbgcity100.jardenberg.se)",
+      "WebFetch(domain:www.sttidningen.se)",
+      "WebFetch(domain:svenskadestinationer.se)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "Bash(find:*)",
+      "mcp__nano-banana__configure_gemini_token"
+    ]
+  }
+}
